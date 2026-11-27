@@ -1,0 +1,29 @@
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities) source(none);
+@source "../components/LiquidButton.vue";
+@source "../components/GlassInput.vue";
+@source "../components/GlassCard.vue";
+@source "../layouts/AppLayout.vue";
+
+:root {
+  --lg-control-radius: 12px;
+  --lg-card-radius: 20px;
+  --lg-glass: rgb(255 255 255 / 45%);
+  --lg-glass-dense: rgb(255 255 255 / 74%);
+  --lg-ink: #202936;
+  --lg-action: #235686;
+  --lg-danger: #963c42;
+  --lg-rim: rgb(255 255 255 / 68%);
+  --lg-rim-bottom: rgb(89 105 125 / 22%);
+  --lg-blur: 20px;
+  --lg-rest: inset 0 1px 0 rgb(255 255 255 / 85%), 0 8px 32px rgb(28 41 58 / 8%);
+  --lg-hover: inset 0 1px 0 rgb(255 255 255 / 95%), 0 12px 36px rgb(28 41 58 / 11%);
+  --lg-pressed: inset 0 2px 5px rgb(28 41 58 / 18%), 0 2px 6px rgb(28 41 58 / 6%);
+  --lg-spring: cubic-bezier(.34, 1.56, .64, 1);
+}
+
+@theme inline {
+  --radius-card: var(--lg-card-radius);
+  --radius-control: var(--lg-control-radius);
+}

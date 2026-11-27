@@ -1,0 +1,80 @@
+# 依赖、构建和测试产物
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+coverage/
+.nyc_output/
+
+# 环境配置和本地凭据
+.env
+.env.*
+!.env.example
+*.local
+.npmrc
+.netrc
+.pypirc
+.aws/
+.ssh/
+
+# 日志、进程文件和临时目录
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.pid
+*.pid.lock
+.cache/
+.tmp/
+temp/
+
+# 数据库文件和导出
+backups/
+dumps/
+exports/
+mysql-data/
+*.bak
+*.dump
+*.sql
+*.sql.gz
+*.sql.zip
+*.sql.bz2
+*.sql.xz
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+*.db-wal
+*.db-shm
+!/database/schema.sql
+!/database/verification.sql
+!/database/migrations/[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]_*.sql
+
+# 证书和私钥
+certs/
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+id_ecdsa*
+
+# IDE 和操作系统
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地项目笔记
+/AI_CONTEXT.md
+/DESIGN.md
